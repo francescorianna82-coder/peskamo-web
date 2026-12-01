@@ -1,0 +1,16 @@
+PeskAMO regional directed coastline database
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Licensed under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Source: https://osmdata.openstreetmap.de/data/coastlines.html
+Derived by regional filtering, geometry simplification, subdivision and lossless tile encoding.
+Exact bundled database: coastalExposureData.json
+SHA-256: 2fae8d6b36c5126d6160baf077d2e2eb9faba743faae77555db141bd0326fe6a
+Source segments: 645811; tiles: 2249; tile segment rows: 651042.
+Coordinates: WGS84, integers at 1e-5 degree resolution. Each directed segment has land on the left and sea on the right. Not for navigation.
+
+Encoding schema 3: tile keys are x:y, the southwest origin in integer coordinate units is (x*10000,y*10000). Decode the base64 tile value as a sequence of unsigned LEB128 varints. Convert each varint n to signed zigzag (n even: n/2; n odd: -(n+1)/2). Four values per segment: start longitude delta, start latitude delta, endpoint longitude delta, endpoint latitude delta. Initial preceding endpoint is (0,0). Add first two deltas to previous endpoint to get start; add last two to start to get endpoint. Update previous endpoint. Add tile origin to both points and divide by 100000 to obtain longitude/latitude degrees. Segments may be present in more than one tile. Segment direction and order are retained.
+
+This data is available without additional restriction under ODbL 1.0. No application source or personal data is included.
