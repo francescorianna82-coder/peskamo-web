@@ -1,0 +1,51 @@
+[
+  {
+    "id": "coast",
+    "name": "Coast",
+    "tag": "01 / COSTA",
+    "title": "Dove la terra incontra il mare.",
+    "description": "Surfcasting, spinning, bolognese e pesca dalla costa. Meteo marino, spot e indice di pescosità.",
+    "features": [
+      "Meteo marino e maree",
+      "Indice di pescosità",
+      "Spot, diario e statistiche"
+    ],
+    "available": true
+  },
+  {
+    "id": "river",
+    "name": "River",
+    "tag": "02 / FIUME",
+    "title": "Segui il ritmo del fiume.",
+    "description": "Una nuova esperienza dedicata alle acque correnti, dalle sorgenti alle grandi valli.",
+    "features": [
+      "Precipitazioni a monte",
+      "Portata, livelli e corrente",
+      "Tecniche e specie fluviali"
+    ]
+  },
+  {
+    "id": "lake",
+    "name": "Lake",
+    "tag": "03 / LAGO",
+    "title": "Leggi ciò che l’acqua nasconde.",
+    "description": "Una nuova prospettiva sulla pesca in acque ferme, pensata per interpretare il tuo ambiente.",
+    "features": [
+      "Temperatura dell’acqua",
+      "Stratificazione e bilancio idrico",
+      "Tecniche e specie lacustri"
+    ]
+  },
+  {
+    "id": "sea",
+    "name": "Sea",
+    "tag": "04 / MARE",
+    "title": "Oltre l’orizzonte.",
+    "description": "Un’esperienza progettata per chi pesca dalla barca e vuole comprendere meglio il mare.",
+    "features": [
+      "Correnti e moto ondoso",
+      "Batimetria e temperatura",
+      "Tecniche e specie marine"
+    ]
+  }
+]
