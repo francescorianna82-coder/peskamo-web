@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <base href="/" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="PeskAMO — L'app che ti aiuta a pescare meglio imparando con te, per te. Indice di pescosità, meteo marino, spot e diario." />
   <meta name="theme-color" content="#051018" />
   <meta property="og:title" content="PeskAMO — Veni. Vidi. Pesci." />
   <meta property="og:description" content="L'app che ti aiuta a pescare meglio imparando con te, per te. Indice di pescosità, meteo marino, spot e diario." />
-  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:image" content="https://www.peskamo.com/assets/og-image.jpg" />
   <meta property="og:url" content="https://www.peskamo.com/coast/" />
-  <title>PeskAMO — Veni. Vidi. Pesci.</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <title>PeskAMO Coast — Veni. Vidi. Pesci.</title>
+  <link rel="canonical" href="https://www.peskamo.com/coast/" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
 </head>
 <body>
 
   <!-- ══ NAVBAR ══ -->
   <nav id="navbar">
     <a href="/" class="nav-logo-wrap">
-      <img src="assets/peskamo-logo.png" alt="PeskAMO" />
+      <img src="/assets/peskamo-logo.png" alt="PeskAMO" />
     </a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="/coast/#hero" class="active">Home</a></li>
-      <li><a href="/coast/#features">Funzionalità</a></li>
-      <li><a href="/coast/#ecosistema">Suite</a></li>
-      <li><a href="abbonamenti.html">Abbonamenti</a></li>
-      <li><a href="/coast/#contatti">Contatti</a></li>
+      <li><a href="/">Ecosistema</a></li><li><a href="#hero" class="active">Coast</a></li>
+      <li><a href="#features">Funzionalità</a></li>
+      <li><a href="/#ecosistema">Suite</a></li>
+      <li><a href="/abbonamenti.html">Abbonamenti</a></li>
+      <li><a href="#contatti">Contatti</a></li>
       <!-- EN — da abilitare quando il sito inglese sara' pronto
       <li>
         <a href="en/index.html" class="lang-switch" aria-label="Switch to English">
@@ -41,7 +41,7 @@
       </li>
       -->
     </ul>
-    <a href="/coast/#hero" class="btn-cta">Scarica l'app</a>
+    <a href="#hero" class="btn-cta">Scarica l'app</a>
     <div class="nav-hamburger" id="hamburger" onclick="toggleMenu()">
       <span></span><span></span><span></span>
     </div>
@@ -50,7 +50,7 @@
   <!-- ══ HERO ══ -->
   <section id="hero">
     <div class="hero-content">
-      <h1>Veni. Vidi. <span>Pesci.</span></h1>
+      <h1>PeskAMO <span>Coast.</span></h1>
       <p class="hero-sub">L'app che ti aiuta a pescare meglio imparando con te, per te.</p>
       <ul class="hero-bullets">
         <li>
@@ -92,10 +92,10 @@
       </ul>
       <div class="store-badges">
        <a href="https://apps.apple.com/us/app/peskamo/id6772815559" class="badge-official">
-          <img src="assets/badge-appstore.svg" alt="Scarica su App Store" />
+          <img src="/assets/badge-appstore.svg" alt="Scarica su App Store" />
         </a>
         <a href="https://play.google.com/store/apps/details?id=com.peskamo.coast" class="badge-official">
-          <img src="assets/badge-googleplay.png" alt="Disponibile su Google Play" />
+          <img src="/assets/badge-googleplay.png" alt="Disponibile su Google Play" />
         </a>
       </div>
       <p class="hero-tagline">
@@ -109,13 +109,13 @@
     <div class="hero-visual">
       <div class="mockup-stack">
         <div class="phone phone-left">
-          <img src="assets/mockup-left.png" alt="PeskAMO Spot" />
+          <img src="/assets/mockup-left.png" alt="PeskAMO Spot" />
         </div>
         <div class="phone phone-center">
-          <img src="assets/mockup-center.png" alt="PeskAMO Home" />
+          <img src="/assets/mockup-center.png" alt="PeskAMO Home" />
         </div>
         <div class="phone phone-right">
-          <img src="assets/mockup-right.png" alt="PeskAMO Meteo" />
+          <img src="/assets/mockup-right.png" alt="PeskAMO Meteo" />
         </div>
       </div>
     </div>
@@ -232,7 +232,7 @@
   <!-- ══ SUITE ══ -->
   <section id="ecosistema">
     <div class="section-title-suite">
-      <img src="assets/peskamo-logo.png" alt="PeskAMO" />
+      <img src="/assets/peskamo-logo.png" alt="PeskAMO" />
       <span class="suite-label">Suite</span>
     </div>
     <div class="section-title">
@@ -242,65 +242,65 @@
 
       <!-- COAST -->
       <div class="eco-card">
-        <div class="eco-img-real" style="background-image: url('assets/eco-coast.jpg');">
+        <div class="eco-img-real" style="background-image: url('/assets/eco-coast.jpg');">
           <div class="eco-img-top">
-            <img src="assets/coast-logo.png" alt="PeskAMO Coast" />
+            <img src="/assets/coast-logo.png" alt="PeskAMO Coast" />
           </div>
           <div class="eco-img-bottom">
-            <img src="assets/coast-icon.png" alt="Coast" />
+            <img src="/assets/coast-icon.png" alt="Coast" />
           </div>
         </div>
         <div class="eco-card-body">
           <p>Pesca dalla costa.<br />Surfcasting, Spinning, Bolognese e altro.</p>
-          <a href="#" class="btn-available">Disponibile ora</a>
+          <a href="#hero" class="btn-available">Disponibile ora</a>
         </div>
       </div>
 
       <!-- SEA -->
       <div class="eco-card">
-        <div class="eco-img-real" style="background-image: url('assets/eco-sea.jpg');">
+        <div class="eco-img-real" style="background-image: url('/assets/eco-sea.jpg');">
           <div class="eco-img-top">
-            <img src="assets/sea-logo.png" alt="PeskAMO Sea" />
+            <img src="/assets/sea-logo.png" alt="PeskAMO Sea" />
           </div>
           <div class="eco-img-bottom">
-            <img src="assets/sea-icon.png" alt="Sea" />
+            <img src="/assets/sea-icon.png" alt="Sea" />
           </div>
         </div>
         <div class="eco-card-body">
           <p>Pesca dalla barca e offshore.</p>
-          <span class="btn-coming">In arrivo</span>
+          <a href="/sea/" class="btn-coming">In sviluppo · Scopri</a>
         </div>
       </div>
 
       <!-- LAKE -->
       <div class="eco-card">
-        <div class="eco-img-real" style="background-image: url('assets/eco-lake.jpg');">
+        <div class="eco-img-real" style="background-image: url('/assets/eco-lake.jpg');">
           <div class="eco-img-top">
-            <img src="assets/lake-logo.png" alt="PeskAMO Lake" />
+            <img src="/assets/lake-logo.png" alt="PeskAMO Lake" />
           </div>
           <div class="eco-img-bottom">
-            <img src="assets/lake-icon.png" alt="Lake" />
+            <img src="/assets/lake-icon.png" alt="Lake" />
           </div>
         </div>
         <div class="eco-card-body">
           <p>Pesca in lago e acque ferme.</p>
-          <span class="btn-coming">In arrivo</span>
+          <a href="/lake/" class="btn-coming">In sviluppo · Scopri</a>
         </div>
       </div>
 
       <!-- RIVER -->
       <div class="eco-card">
-        <div class="eco-img-real" style="background-image: url('assets/eco-river.jpg');">
+        <div class="eco-img-real" style="background-image: url('/assets/eco-river.jpg');">
           <div class="eco-img-top">
-            <img src="assets/river-logo.png" alt="PeskAMO River" />
+            <img src="/assets/river-logo.png" alt="PeskAMO River" />
           </div>
           <div class="eco-img-bottom">
-            <img src="assets/river-icon.png" alt="River" />
+            <img src="/assets/river-icon.png" alt="River" />
           </div>
         </div>
         <div class="eco-card-body">
           <p>Pesca in fiume e acque correnti.</p>
-          <span class="btn-coming">In arrivo</span>
+          <a href="/river/" class="btn-coming">In sviluppo · Scopri</a>
         </div>
       </div>
 
@@ -318,7 +318,7 @@
       <form class="newsletter-form"
             action="https://formspree.io/f/xvzyrgvj"
             method="POST">
-        <input type="email" name="email" placeholder="La tua email" required />
+        <input aria-label="Indirizzo email" type="email" name="email" placeholder="La tua email" required />
         <button type="submit">Iscriviti</button>
       </form>
     </div>
@@ -329,25 +329,25 @@
     <div class="footer-top">
       <div class="footer-col footer-logo">
         <a href="/">
-          <img src="assets/peskamo-logo.png" alt="PeskAMO" class="footer-logo-img" />
+          <img src="/assets/peskamo-logo.png" alt="PeskAMO" class="footer-logo-img" />
         </a>
         <p class="footer-desc">L'app intelligente per scegliere il momento migliore per pescare.</p>
         <div class="footer-badges">
            <a href="https://apps.apple.com/us/app/peskamo/id6772815559" class="badge-official">
-            <img src="assets/badge-appstore.svg" alt="Scarica su App Store" />
+            <img src="/assets/badge-appstore.svg" alt="Scarica su App Store" />
           </a>
-          <a href="#" class="badge-official">
-            <img src="assets/badge-googleplay.png" alt="Disponibile su Google Play" />
+          <a href="https://play.google.com/store/apps/details?id=com.peskamo.coast" class="badge-official">
+            <img src="/assets/badge-googleplay.png" alt="Disponibile su Google Play" />
           </a>
         </div>
       </div>
       <div class="footer-col">
         <h4>Link Rapidi</h4>
         <ul>
-          <li><a href="/coast/#hero">Home</a></li>
-          <li><a href="/coast/#features">Funzionalita'</a></li>
-          <li><a href="/coast/#ecosistema">Suite</a></li>
-          <li><a href="abbonamenti.html">Abbonamenti</a></li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Funzionalita'</a></li>
+          <li><a href="/#ecosistema">Suite</a></li>
+          <li><a href="/abbonamenti.html">Abbonamenti</a></li>
         </ul>
       </div>
 
@@ -355,42 +355,27 @@
  <div class="footer-col">
   <h4>Supporto</h4>
   <ul>
-    <li><a href="faq.html">FAQ</a></li>
-    <li><a href="support.html">Supporto</a></li>
+    <li><a href="/faq.html">FAQ</a></li>
+    <li><a href="/support.html">Supporto</a></li>
     <li><a href="mailto:support@peskamo.it">Contatti</a></li>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-    <li><a href="termini.html">Termini di utilizzo</a></li>
-    <li><a href="abbonamenti.html">Abbonamenti</a></li>
+    <li><a href="/privacy.html">Privacy Policy</a></li>
+    <li><a href="/termini.html">Termini di utilizzo</a></li>
+    <li><a href="/abbonamenti.html">Abbonamenti</a></li>
   </ul>
 </div>
 
 
 
       <div class="footer-col">
-        <h4>Seguici</h4>
+        <h4>Lingua del sito</h4>
         <div class="social-icons">
-          <a href="#" class="social-icon" aria-label="Instagram">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
-            </svg>
-          </a>
-          <a href="#" class="social-icon" aria-label="Facebook">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-            </svg>
-          </a>
-          <a href="#" class="social-icon" aria-label="YouTube">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
-              <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
-            </svg>
-          </a>
+          
+          
+          
         </div>
         <div class="footer-lang">
           <span>Lingua:</span>
-          <a href="/" class="active-lang">IT</a>
+          <a href="/coast/" class="active-lang">IT</a>
           <!-- EN — da abilitare quando il sito inglese sara' pronto
           <span>|</span>
           <a href="en/index.html">
@@ -409,13 +394,13 @@
     <div class="footer-bottom">
       <p>&copy; 2026 PeskAMO. Tutti i diritti riservati.</p>
       <div class="footer-bottom-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="termini.html">Termini di utilizzo</a>
-        <a href="abbonamenti.html">Abbonamenti</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/termini.html">Termini di utilizzo</a>
+        <a href="/abbonamenti.html">Abbonamenti</a>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
