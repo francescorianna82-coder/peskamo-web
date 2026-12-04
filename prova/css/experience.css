@@ -8,3 +8,17 @@
 .p-newsform{flex:0 1 420px;display:grid;gap:12px;width:100%;min-width:0}.p-newsform>label{font-size:.85rem;font-weight:650}.p-newsform>input{width:100%;min-width:0;font:inherit;color:var(--p-ink);background:#07151e;border:1px solid #ffffff55;border-radius:4px;padding:12px}.p-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400!important;color:var(--p-muted)}.p-consent input{accent-color:var(--p-accent);margin-top:5px;flex-shrink:0}.p-consent a{color:var(--p-accent)}.p-newsform button{font-family:inherit;cursor:pointer;justify-self:start}
 
 .p-preview-banner{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;text-align:center;padding:8px 15px;background:#d9b977;color:#182028;font:700 12px/1.5 system-ui,sans-serif;letter-spacing:.04em}.p-preview-banner a{color:#182028;text-decoration:underline;text-underline-offset:3px}.p-newsform button:disabled{opacity:.6;cursor:not-allowed;transform:none}
+
+/* Refined editorial scale and original Coast screenshot fan. */
+.p-herocopy h1,.p-productcopy h1{font-size:clamp(2.6rem,5.2vw,4.7rem);letter-spacing:-.055em;line-height:1.04;margin-bottom:24px}
+.p-intro h2{font-size:clamp(1.65rem,2.7vw,2.65rem);letter-spacing:-.035em;line-height:1.15}
+.p-productcopy h2{font-size:clamp(1.25rem,2.2vw,1.9rem)}
+.p-worldbody h3{font-size:clamp(1.75rem,3vw,2.65rem)}
+.p-herogrid{grid-template-columns:1fr 1fr}
+.p-phonefan{position:relative;isolation:isolate;width:min(100%,520px);aspect-ratio:1.1;justify-self:center;align-self:center;display:block}
+.p-phonefan img{position:absolute;display:block;top:7%;width:43%;height:86%;object-fit:contain;filter:drop-shadow(0 15px 20px #0009)}
+.p-fan-left{left:10%;transform:translateX(-8%) rotate(-12deg);z-index:1}
+.p-fan-right{right:10%;transform:translateX(8%) rotate(12deg);z-index:1}
+.p-fan-center{left:28.5%;z-index:2;transform:translateY(-3%) scale(1.12)}
+@media(max-width:820px){.p-herogrid{grid-template-columns:1fr;gap:24px;padding-block:48px}.p-phonefan{width:min(100%,420px)}}
+@media(max-width:520px){.p-herocopy h1,.p-productcopy h1{font-size:clamp(2.3rem,9vw,3.2rem)}.p-phonefan{width:min(100%,350px)}}
